@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=ru.template.Multimedia
+Exec=/usr/bin/ru.template.Multimedia
+Name=Multimedia
+Name[ru]=Мультимедиа
+
+[X-Application]
+Permissions=Audio;Camera;MediaIndexing;Microphone;Music;Videos
+OrganizationName=ru.template
+ApplicationName=Multimedia
+ExecDBus=/usr/bin/ru.template.Multimedia
