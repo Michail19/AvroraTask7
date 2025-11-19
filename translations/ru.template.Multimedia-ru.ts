@@ -12,67 +12,67 @@
 <context>
     <name>DictaphonePage</name>
     <message>
-        <location filename="../qml/pages/DictaphonePage.qml" line="113"/>
+        <location filename="../qml/pages/DictaphonePage.qml" line="112"/>
         <source>Dictaphone</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/DictaphonePage.qml" line="118"/>
+        <location filename="../qml/pages/DictaphonePage.qml" line="116"/>
         <source>Recording Info</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/DictaphonePage.qml" line="128"/>
+        <location filename="../qml/pages/DictaphonePage.qml" line="126"/>
         <source>Recorded time: %1 seconds</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/DictaphonePage.qml" line="139"/>
+        <location filename="../qml/pages/DictaphonePage.qml" line="136"/>
         <source>Playback Info</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/DictaphonePage.qml" line="149"/>
+        <location filename="../qml/pages/DictaphonePage.qml" line="146"/>
         <source>Current position: %1 seconds</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/DictaphonePage.qml" line="163"/>
+        <location filename="../qml/pages/DictaphonePage.qml" line="159"/>
         <source>Status: Recording...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/DictaphonePage.qml" line="165"/>
+        <location filename="../qml/pages/DictaphonePage.qml" line="161"/>
         <source>Status: Recording Paused</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/DictaphonePage.qml" line="167"/>
+        <location filename="../qml/pages/DictaphonePage.qml" line="163"/>
         <source>Status: Playing</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/DictaphonePage.qml" line="169"/>
+        <location filename="../qml/pages/DictaphonePage.qml" line="165"/>
         <source>Status: Playback Paused</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/DictaphonePage.qml" line="171"/>
+        <location filename="../qml/pages/DictaphonePage.qml" line="167"/>
         <source>Status: Ready</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/DictaphonePage.qml" line="179"/>
+        <location filename="../qml/pages/DictaphonePage.qml" line="174"/>
         <source>Controls</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/DictaphonePage.qml" line="251"/>
+        <location filename="../qml/pages/DictaphonePage.qml" line="243"/>
         <source>File: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/DictaphonePage.qml" line="251"/>
+        <location filename="../qml/pages/DictaphonePage.qml" line="243"/>
         <source>No file recorded</source>
         <translation type="unfinished"></translation>
     </message>
@@ -80,38 +80,38 @@
 <context>
     <name>PlaylistPage</name>
     <message>
-        <location filename="../qml/pages/PlaylistPage.qml" line="23"/>
+        <location filename="../qml/pages/PlaylistPage.qml" line="24"/>
         <source>Add music</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/PlaylistPage.qml" line="27"/>
+        <location filename="../qml/pages/PlaylistPage.qml" line="28"/>
         <source>Select audio files</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/PlaylistPage.qml" line="61"/>
-        <location filename="../qml/pages/PlaylistPage.qml" line="131"/>
+        <location filename="../qml/pages/PlaylistPage.qml" line="70"/>
+        <location filename="../qml/pages/PlaylistPage.qml" line="140"/>
         <source>Playlist</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/PlaylistPage.qml" line="76"/>
+        <location filename="../qml/pages/PlaylistPage.qml" line="85"/>
         <source>Now playing: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/PlaylistPage.qml" line="77"/>
+        <location filename="../qml/pages/PlaylistPage.qml" line="86"/>
         <source>No track playing</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/PlaylistPage.qml" line="168"/>
+        <location filename="../qml/pages/PlaylistPage.qml" line="177"/>
         <source>Remove from playlist</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/PlaylistPage.qml" line="195"/>
+        <location filename="../qml/pages/PlaylistPage.qml" line="204"/>
         <source>No tracks in playlist</source>
         <translation type="unfinished"></translation>
     </message>
@@ -133,12 +133,12 @@
     <name>VideoPlayerPage</name>
     <message>
         <location filename="../qml/pages/VideoPlayerPage.qml" line="44"/>
-        <source>Select video</source>
+        <source>Выбрать видео</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/VideoPlayerPage.qml" line="48"/>
-        <source>Select video file</source>
+        <location filename="../qml/pages/VideoPlayerPage.qml" line="57"/>
+        <source>Выберите видеофайл</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

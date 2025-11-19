@@ -108,11 +108,11 @@
 <context>
     <name>VideoPlayerPage</name>
     <message>
-        <source>Select video</source>
+        <source>Выбрать видео</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Select video file</source>
+        <source>Выберите видеофайл</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

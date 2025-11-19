@@ -1,6 +1,7 @@
 import QtQuick 2.6
 import Sailfish.Silica 1.0
 import QtMultimedia 5.6
+import Sailfish.Pickers 1.0
 
 Page {
     allowedOrientations: Orientation.All
@@ -22,11 +23,19 @@ Page {
             MenuItem {
                 text: qsTr("Add music")
                 onClicked: {
-                    pageStack.push("Sailfish.Pickers.FilePickerPage", {
+                    var dialog = pageStack.push("Sailfish.Pickers.FilePickerPage", {
                         nameFilters: ["*.mp3", "*.wav", "*.ogg", "*.flac", "*.m4a", "*.aac"],
                         title: qsTr("Select audio files")
-                    }).accepted.connect(function() {
-                        if (dialog.selectedContent) {
+                    })
+
+                    console.log("Dialog returned:", dialog)
+                    console.log("Type:", dialog ? dialog.toString() : "undefined")
+
+                    dialog.onStatusChanged = function() {
+                        if (dialog.status === PageStatus.Inactive && dialog.selectedContent) {
+
+                            console.log("Picked:", dialog.selectedContent)
+
                             for (var i = 0; i < dialog.selectedContent.length; i++) {
                                 var fileUrl = dialog.selectedContent[i]
                                 playlist.addItem(fileUrl)
@@ -35,19 +44,19 @@ Page {
                                 var title = fileName.replace(/\.[^/.]+$/, "")
 
                                 metaBySource[fileUrl] = {
-                                    "title": title,
-                                    "fileName": fileName,
-                                    "filePath": fileUrl,
-                                    "mimeType": "audio/mpeg"
+                                    title: title,
+                                    fileName: fileName,
+                                    filePath: fileUrl,
+                                    mimeType: "audio/mpeg"
                                 }
                             }
 
-                            if (player.playbackState !== MediaPlayer.PlayingState && playlist.itemCount > 0) {
+                            if (playlist.itemCount > 0 && player.playbackState !== MediaPlayer.PlayingState) {
                                 playlist.currentIndex = 0
                                 player.play()
                             }
                         }
-                    })
+                    }
                 }
             }
         }
