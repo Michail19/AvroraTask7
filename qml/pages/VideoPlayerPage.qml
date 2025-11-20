@@ -42,43 +42,35 @@ Page {
 
             MenuItem {
                 text: qsTr("Выбрать видео")
-                onClicked: {
-                    //var dialog = pageStack.push("Sailfish.Pickers.FilePickerPage", {
-                    //    nameFilters: [ "*.mp4", "*.avi", "*.mkv", "*.mov", "*.wmv" ],
-                    //    title: qsTr("Выберите видеофайл")
-                    //})
 
-                    //console.log("Dialog returned:", dialog)
-                    //console.log("Type:", dialog ? dialog.toString() : "undefined")
-                    //console.log("Returned:", Object.keys(dialog))
+                onClicked: {
+                    // Функция для обработки выбора файла
+                    function handleFileSelection() {
+                        var dialog = pageStack.currentPage
+                        if (dialog && dialog.selectedContentChanged) {
+                            dialog.selectedContentChanged.connect(function() {
+                                if (dialog.selectedContent) {
+                                    videoPlayerPage.videoSource = dialog.selectedContent
+                                    player.play()
+                                    // Отключаем отслеживание после успеха
+                                    pageStack.currentPageChanged.disconnect(handleFileSelection)
+                                }
+                            })
+                        }
+                    }
 
                     pageStack.push("Sailfish.Pickers.FilePickerPage", {
                         nameFilters: [ "*.mp4", "*.avi", "*.mkv", "*.mov", "*.wmv" ],
                         title: qsTr("Выберите видеофайл")
                     })
 
-                    // Используем Timer для получения доступа к диалогу после его создания
-                    Qt.callLater(function() {
-                        var dialog = pageStack.currentPage
-                        if (dialog && dialog.selectedContentChanged) {
-                            dialog.selectedContentChanged.connect(function() {
-                                console.log("Selected video:", dialog.selectedContent)
-                                if (dialog.selectedContent) {
-                                    videoPlayerPage.videoSource = dialog.selectedContent
-                                    player.play()
-                                }
-                            })
-                        }
-                    })
+                    // Подключаемся к изменению текущей страницы
+                    pageStack.currentPageChanged.connect(handleFileSelection)
                 }
             }
 
             onClicked: {
-                if (player.playbackState === MediaPlayer.PlayingState) {
-                    player.pause()
-                } else if (player.playbackState === MediaPlayer.PausedState) {
-                    player.play()
-                }
+                togglePlayPause()
             }
         }
     }

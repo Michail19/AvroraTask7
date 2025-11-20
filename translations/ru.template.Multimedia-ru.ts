@@ -137,7 +137,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/VideoPlayerPage.qml" line="57"/>
+        <location filename="../qml/pages/VideoPlayerPage.qml" line="64"/>
         <source>Выберите видеофайл</source>
         <translation type="unfinished"></translation>
     </message>
